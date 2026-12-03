@@ -27,6 +27,14 @@ Estudante de Engenharia de Software com foco em desenvolvimento backend, princip
 
 ---
 
+## Atualmente estudando
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,docker&theme=dark">
+</p>
+
+---
+
 ## Tecnologias
 
 <table>
@@ -76,11 +84,3 @@ Estudante de Engenharia de Software com foco em desenvolvimento backend, princip
 </table>
 
 ---
-
-## Atualmente estudando
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,docker&theme=dark">
-</p>
-
-`Java` · `Spring Boot` · `React` · `Docker` · `Arquitetura Backend`
